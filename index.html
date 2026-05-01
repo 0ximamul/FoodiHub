@@ -1,0 +1,1294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="FoodieHub - Delicious food delivered fast. Fresh ingredients, authentic taste, and quick delivery to your door." />
+  <meta name="keywords" content="food delivery, restaurant, burger, pizza, BBQ, FoodieHub, online order" />
+  <meta name="author" content="FoodieHub Restaurant" />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="FoodieHub - Delicious Food, Delivered Fast" />
+  <meta property="og:description" content="Fresh ingredients, authentic taste, quick delivery." />
+  <meta property="og:type" content="website" />
+
+  <title>FoodieHub | Delicious Food, Delivered Fast 🍔</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════ PRELOADER ══════════════════════ -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-content">
+      <div class="preloader-logo">
+        🍔 <span>FoodieHub</span>
+      </div>
+      <div class="preloader-bar">
+        <div class="preloader-fill"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ══════════════════════ ANNOUNCEMENT BAR ══════════════════════ -->
+  <div class="announcement-bar" id="announcementBar">
+    <div class="announcement-content">
+      <i class="fas fa-fire"></i>
+      <span>🎉 LIMITED TIME OFFER — Use code <strong>FOODIE20</strong> for 20% OFF your first order!</span>
+      <a href="#offers" class="ann-cta">Claim Now</a>
+    </div>
+    <button class="ann-close" id="annClose" aria-label="Close announcement">
+      <i class="fas fa-times"></i>
+    </button>
+  </div>
+
+  <!-- ══════════════════════ NAVBAR ══════════════════════ -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+
+      <!-- Logo -->
+      <a href="#home" class="nav-logo">
+        <div class="logo-icon">🍔</div>
+        <div class="logo-text">
+          <span class="logo-main">FoodieHub</span>
+          <span class="logo-sub">Fresh & Fast</span>
+        </div>
+      </a>
+
+      <!-- Nav Links -->
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home"         class="nav-link active">Home</a></li>
+        <li><a href="#menu"         class="nav-link">Menu</a></li>
+        <li><a href="#why-us"       class="nav-link">Why Us</a></li>
+        <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+        <li><a href="#offers"       class="nav-link">Offers</a></li>
+        <li><a href="#testimonials" class="nav-link">Reviews</a></li>
+        <li><a href="#contact"      class="nav-link">Contact</a></li>
+      </ul>
+
+      <!-- Nav Right -->
+      <div class="nav-right">
+        <button class="cart-btn" id="cartBtn" aria-label="Shopping cart">
+          <i class="fas fa-shopping-bag"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="#menu" class="btn btn-nav">Order Now</a>
+        <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- ══════════════════════ CART SIDEBAR ══════════════════════ -->
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3><i class="fas fa-shopping-bag"></i> Your Cart</h3>
+      <button class="cart-close" id="cartClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-empty" id="cartEmpty">
+        <div class="empty-icon">🛒</div>
+        <p>Your cart is empty!</p>
+        <a href="#menu" class="btn btn-primary btn-sm">Browse Menu</a>
+      </div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none;">
+      <div class="cart-subtotal">
+        <span>Subtotal:</span>
+        <span id="cartSubtotal">$0.00</span>
+      </div>
+      <div class="cart-delivery">
+        <span>Delivery:</span>
+        <span class="free-delivery">FREE</span>
+      </div>
+      <div class="cart-total">
+        <span>Total:</span>
+        <span id="cartTotal">$0.00</span>
+      </div>
+      <button class="btn btn-primary btn-full checkout-btn">
+        <i class="fas fa-lock"></i> Checkout Securely
+      </button>
+      <button class="btn btn-outline btn-full clear-cart" id="clearCart">
+        Clear Cart
+      </button>
+    </div>
+  </div>
+
+  <!-- ══════════════════════ HERO SECTION ══════════════════════ -->
+  <section class="hero" id="home">
+    <div class="hero-bg-shapes">
+      <div class="shape shape-1"></div>
+      <div class="shape shape-2"></div>
+      <div class="shape shape-3"></div>
+    </div>
+
+    <div class="container hero-container">
+
+      <!-- Hero Left -->
+      <div class="hero-content" data-aos="fade-right">
+
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          🚀 Fast Delivery in 30 Minutes
+        </div>
+
+        <h1 class="hero-title">
+          Delicious Food,<br/>
+          <span class="hero-accent">Delivered Fast</span>
+        </h1>
+
+        <p class="hero-subtitle">
+          Fresh ingredients, authentic taste, and lightning-quick delivery
+          straight to your door. Experience restaurant-quality meals
+          from the comfort of your home.
+        </p>
+
+        <!-- Stats Row -->
+        <div class="hero-stats">
+          <div class="hero-stat">
+            <span class="stat-num">50K+</span>
+            <span class="stat-label">Happy Customers</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="hero-stat">
+            <span class="stat-num">200+</span>
+            <span class="stat-label">Menu Items</span>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="hero-stat">
+            <span class="stat-num">4.9★</span>
+            <span class="stat-label">Avg Rating</span>
+          </div>
+        </div>
+
+        <!-- CTA Buttons -->
+        <div class="hero-buttons">
+          <a href="#menu" class="btn btn-primary btn-large">
+            <i class="fas fa-utensils"></i>
+            Order Now
+          </a>
+          <a href="#menu-categories" class="btn btn-outline-light btn-large">
+            <i class="fas fa-book-open"></i>
+            View Menu
+          </a>
+        </div>
+
+        <!-- Trust Badges -->
+        <div class="trust-badges">
+          <div class="trust-item">
+            <i class="fas fa-shield-alt"></i>
+            <span>Secure Payment</span>
+          </div>
+          <div class="trust-item">
+            <i class="fas fa-undo"></i>
+            <span>Money Back</span>
+          </div>
+          <div class="trust-item">
+            <i class="fas fa-headset"></i>
+            <span>24/7 Support</span>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Hero Right - Food Image -->
+      <div class="hero-image-section" data-aos="fade-left">
+        <div class="hero-img-wrapper">
+
+          <!-- Main Food Image -->
+          <div class="hero-plate">
+            <img
+              src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=600&h=600&fit=crop"
+              alt="Delicious Burger"
+              class="hero-food-img"
+            />
+          </div>
+
+          <!-- Floating Cards -->
+          <div class="float-card card-delivery">
+            <div class="float-card-icon">🛵</div>
+            <div class="float-card-info">
+              <span class="float-title">Fast Delivery</span>
+              <span class="float-sub">Est. 25-30 min</span>
+            </div>
+          </div>
+
+          <div class="float-card card-rating">
+            <div class="stars-row">
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+              <i class="fas fa-star"></i>
+            </div>
+            <span class="float-title">4.9 / 5.0 Rating</span>
+            <span class="float-sub">Based on 12,000+ reviews</span>
+          </div>
+
+          <div class="float-card card-order">
+            <div class="float-card-icon">✅</div>
+            <div class="float-card-info">
+              <span class="float-title">Order Confirmed!</span>
+              <span class="float-sub">Your food is on the way</span>
+            </div>
+          </div>
+
+          <!-- Floating Food Emojis -->
+          <div class="emoji-float e1">🍕</div>
+          <div class="emoji-float e2">🍟</div>
+          <div class="emoji-float e3">🧃</div>
+          <div class="emoji-float e4">🍰</div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Scroll Down -->
+    <a href="#featured" class="hero-scroll">
+      <div class="scroll-icon">
+        <i class="fas fa-chevron-down"></i>
+      </div>
+    </a>
+  </section>
+
+  <!-- ══════════════════════ BRANDS / PARTNERS ══════════════════════ -->
+  <section class="brands-section">
+    <div class="container">
+      <p class="brands-label">Trusted & Featured On</p>
+      <div class="brands-track">
+        <div class="brands-slider">
+          <span class="brand-item">🏆 Forbes</span>
+          <span class="brand-item">📰 TechCrunch</span>
+          <span class="brand-item">🌟 Eater</span>
+          <span class="brand-item">🍴 Food Network</span>
+          <span class="brand-item">📱 App Store</span>
+          <span class="brand-item">🏆 Forbes</span>
+          <span class="brand-item">📰 TechCrunch</span>
+          <span class="brand-item">🌟 Eater</span>
+          <span class="brand-item">🍴 Food Network</span>
+          <span class="brand-item">📱 App Store</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ FEATURED DISHES ══════════════════════ -->
+  <section class="featured section" id="featured">
+    <div class="container">
+
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">🔥 Fan Favorites</span>
+        <h2 class="section-title">Our <span class="accent">Featured</span> Dishes</h2>
+        <p class="section-desc">
+          Handpicked bestsellers loved by thousands of customers every day.
+          Fresh, flavorful, and ready in minutes.
+        </p>
+      </div>
+
+      <!-- Featured Grid -->
+      <div class="featured-grid" id="featuredGrid">
+
+        <!-- Dish 1 -->
+        <div class="dish-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="dish-image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=400&h=300&fit=crop"
+              alt="Classic Smash Burger"
+              class="dish-image"
+            />
+            <div class="dish-badge best-seller">Best Seller</div>
+            <button class="dish-wishlist" aria-label="Add to wishlist">
+              <i class="far fa-heart"></i>
+            </button>
+            <div class="dish-overlay">
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+          </div>
+          <div class="dish-body">
+            <div class="dish-category">🍔 Burger</div>
+            <h3 class="dish-name">Classic Smash Burger</h3>
+            <p class="dish-desc">Double smashed patty, cheddar, caramelized onions, secret sauce</p>
+            <div class="dish-meta">
+              <div class="dish-rating">
+                <i class="fas fa-star"></i>
+                <span class="rating-num">4.9</span>
+                <span class="rating-count">(2.4k)</span>
+              </div>
+              <div class="dish-time">
+                <i class="fas fa-clock"></i> 20 min
+              </div>
+            </div>
+            <div class="dish-footer">
+              <div class="dish-price">
+                <span class="price-current">$12.99</span>
+                <span class="price-old">$15.99</span>
+              </div>
+              <button class="btn-add-cart" data-name="Classic Smash Burger" data-price="12.99" data-emoji="🍔">
+                <i class="fas fa-plus"></i> Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dish 2 -->
+        <div class="dish-card" data-aos="fade-up" data-aos-delay="150">
+          <div class="dish-image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=400&h=300&fit=crop"
+              alt="Margherita Pizza"
+              class="dish-image"
+            />
+            <div class="dish-badge new">New</div>
+            <button class="dish-wishlist" aria-label="Add to wishlist">
+              <i class="far fa-heart"></i>
+            </button>
+            <div class="dish-overlay">
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+          </div>
+          <div class="dish-body">
+            <div class="dish-category">🍕 Pizza</div>
+            <h3 class="dish-name">Margherita Royale</h3>
+            <p class="dish-desc">San Marzano tomato, fresh mozzarella, basil, extra virgin olive oil</p>
+            <div class="dish-meta">
+              <div class="dish-rating">
+                <i class="fas fa-star"></i>
+                <span class="rating-num">4.8</span>
+                <span class="rating-count">(1.8k)</span>
+              </div>
+              <div class="dish-time">
+                <i class="fas fa-clock"></i> 25 min
+              </div>
+            </div>
+            <div class="dish-footer">
+              <div class="dish-price">
+                <span class="price-current">$14.99</span>
+                <span class="price-old">$18.99</span>
+              </div>
+              <button class="btn-add-cart" data-name="Margherita Royale" data-price="14.99" data-emoji="🍕">
+                <i class="fas fa-plus"></i> Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dish 3 -->
+        <div class="dish-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="dish-image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1544025162-d76694265947?w=400&h=300&fit=crop"
+              alt="BBQ Ribs Platter"
+              class="dish-image"
+            />
+            <div class="dish-badge hot">🔥 Hot</div>
+            <button class="dish-wishlist" aria-label="Add to wishlist">
+              <i class="far fa-heart"></i>
+            </button>
+            <div class="dish-overlay">
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+          </div>
+          <div class="dish-body">
+            <div class="dish-category">🥩 BBQ</div>
+            <h3 class="dish-name">BBQ Ribs Platter</h3>
+            <p class="dish-desc">Slow-cooked baby back ribs, smoky BBQ glaze, coleslaw & fries</p>
+            <div class="dish-meta">
+              <div class="dish-rating">
+                <i class="fas fa-star"></i>
+                <span class="rating-num">4.9</span>
+                <span class="rating-count">(3.1k)</span>
+              </div>
+              <div class="dish-time">
+                <i class="fas fa-clock"></i> 30 min
+              </div>
+            </div>
+            <div class="dish-footer">
+              <div class="dish-price">
+                <span class="price-current">$22.99</span>
+                <span class="price-old">$27.99</span>
+              </div>
+              <button class="btn-add-cart" data-name="BBQ Ribs Platter" data-price="22.99" data-emoji="🥩">
+                <i class="fas fa-plus"></i> Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dish 4 -->
+        <div class="dish-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="dish-image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1551024506-0bccd828d307?w=400&h=300&fit=crop"
+              alt="Loaded Nachos"
+              class="dish-image"
+            />
+            <button class="dish-wishlist" aria-label="Add to wishlist">
+              <i class="far fa-heart"></i>
+            </button>
+            <div class="dish-overlay">
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+          </div>
+          <div class="dish-body">
+            <div class="dish-category">🧀 Snacks</div>
+            <h3 class="dish-name">Loaded Nachos</h3>
+            <p class="dish-desc">Crispy tortillas, cheese sauce, jalapeños, sour cream, guacamole</p>
+            <div class="dish-meta">
+              <div class="dish-rating">
+                <i class="fas fa-star"></i>
+                <span class="rating-num">4.7</span>
+                <span class="rating-count">(987)</span>
+              </div>
+              <div class="dish-time">
+                <i class="fas fa-clock"></i> 15 min
+              </div>
+            </div>
+            <div class="dish-footer">
+              <div class="dish-price">
+                <span class="price-current">$9.99</span>
+                <span class="price-old">$12.99</span>
+              </div>
+              <button class="btn-add-cart" data-name="Loaded Nachos" data-price="9.99" data-emoji="🧀">
+                <i class="fas fa-plus"></i> Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dish 5 -->
+        <div class="dish-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="dish-image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=400&h=300&fit=crop"
+              alt="Chocolate Lava Cake"
+              class="dish-image"
+            />
+            <div class="dish-badge trending">Trending</div>
+            <button class="dish-wishlist" aria-label="Add to wishlist">
+              <i class="far fa-heart"></i>
+            </button>
+            <div class="dish-overlay">
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+          </div>
+          <div class="dish-body">
+            <div class="dish-category">🍰 Dessert</div>
+            <h3 class="dish-name">Chocolate Lava Cake</h3>
+            <p class="dish-desc">Warm dark chocolate cake, molten center, vanilla ice cream scoop</p>
+            <div class="dish-meta">
+              <div class="dish-rating">
+                <i class="fas fa-star"></i>
+                <span class="rating-num">5.0</span>
+                <span class="rating-count">(4.2k)</span>
+              </div>
+              <div class="dish-time">
+                <i class="fas fa-clock"></i> 20 min
+              </div>
+            </div>
+            <div class="dish-footer">
+              <div class="dish-price">
+                <span class="price-current">$7.99</span>
+                <span class="price-old">$10.99</span>
+              </div>
+              <button class="btn-add-cart" data-name="Chocolate Lava Cake" data-price="7.99" data-emoji="🍰">
+                <i class="fas fa-plus"></i> Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Dish 6 -->
+        <div class="dish-card" data-aos="fade-up" data-aos-delay="350">
+          <div class="dish-image-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?w=400&h=300&fit=crop"
+              alt="Tropical Smoothie"
+              class="dish-image"
+            />
+            <div class="dish-badge vegan">🌿 Vegan</div>
+            <button class="dish-wishlist" aria-label="Add to wishlist">
+              <i class="far fa-heart"></i>
+            </button>
+            <div class="dish-overlay">
+              <button class="quick-view-btn">Quick View</button>
+            </div>
+          </div>
+          <div class="dish-body">
+            <div class="dish-category">🥤 Drinks</div>
+            <h3 class="dish-name">Tropical Smoothie</h3>
+            <p class="dish-desc">Mango, pineapple, coconut milk, chia seeds, fresh mint leaves</p>
+            <div class="dish-meta">
+              <div class="dish-rating">
+                <i class="fas fa-star"></i>
+                <span class="rating-num">4.8</span>
+                <span class="rating-count">(1.3k)</span>
+              </div>
+              <div class="dish-time">
+                <i class="fas fa-clock"></i> 10 min
+              </div>
+            </div>
+            <div class="dish-footer">
+              <div class="dish-price">
+                <span class="price-current">$6.99</span>
+                <span class="price-old">$8.99</span>
+              </div>
+              <button class="btn-add-cart" data-name="Tropical Smoothie" data-price="6.99" data-emoji="🥤">
+                <i class="fas fa-plus"></i> Add
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <!-- End Featured Grid -->
+
+      <div class="section-cta" data-aos="fade-up">
+        <a href="#menu-categories" class="btn btn-primary btn-large">
+          <i class="fas fa-th-large"></i> Explore Full Menu
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════ WHY CHOOSE US ══════════════════════ -->
+  <section class="why-us section" id="why-us">
+    <div class="why-us-bg">
+      <div class="why-bg-shape"></div>
+    </div>
+    <div class="container">
+
+      <div class="why-us-grid">
+
+        <!-- Left: Image -->
+        <div class="why-image" data-aos="fade-right">
+          <div class="why-img-wrapper">
+            <img
+              src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&h=700&fit=crop"
+              alt="Chef cooking fresh food"
+              class="why-img"
+            />
+            <div class="why-img-badge">
+              <div class="badge-icon">👨‍🍳</div>
+              <div class="badge-text">
+                <strong>Expert Chefs</strong>
+                <span>10+ Years Experience</span>
+              </div>
+            </div>
+            <div class="why-img-card">
+              <i class="fas fa-leaf"></i>
+              <span>100% Fresh Ingredients Daily</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Content -->
+        <div class="why-content" data-aos="fade-left">
+          <span class="section-tag">💯 Why We're Different</span>
+          <h2 class="section-title">Why Choose <span class="accent">FoodieHub?</span></h2>
+          <p class="section-desc">
+            We're not just another food delivery app. We're committed to delivering
+            exceptional quality, speed, and value with every single order.
+          </p>
+
+          <div class="why-features">
+
+            <div class="why-card">
+              <div class="why-icon" style="background: linear-gradient(135deg,#ff6b35,#f7931e)">
+                <i class="fas fa-seedling"></i>
+              </div>
+              <div class="why-text">
+                <h4>Fresh Ingredients</h4>
+                <p>We source only the finest local and organic ingredients, delivered fresh to our kitchen daily.</p>
+              </div>
+            </div>
+
+            <div class="why-card">
+              <div class="why-icon" style="background: linear-gradient(135deg,#e74c3c,#c0392b)">
+                <i class="fas fa-shipping-fast"></i>
+              </div>
+              <div class="why-text">
+                <h4>Lightning Fast Delivery</h4>
+                <p>Our optimized delivery network ensures your food arrives hot and fresh in under 30 minutes.</p>
+              </div>
+            </div>
+
+            <div class="why-card">
+              <div class="why-icon" style="background: linear-gradient(135deg,#f7931e,#e74c3c)">
+                <i class="fas fa-medal"></i>
+              </div>
+              <div class="why-text">
+                <h4>Award-Winning Quality</h4>
+                <p>Recognized as the #1 food delivery service with 4.9★ ratings from over 50,000 customers.</p>
+              </div>
+            </div>
+
+            <div class="why-card">
+              <div class="why-icon" style="background: linear-gradient(135deg,#27ae60,#2ecc71)">
+                <i class="fas fa-tag"></i>
+              </div>
+              <div class="why-text">
+                <h4>Unbeatable Prices</h4>
+                <p>Premium restaurant quality at prices you'll love. Regular deals and loyalty rewards program.</p>
+              </div>
+            </div>
+
+            <div class="why-card">
+              <div class="why-icon" style="background: linear-gradient(135deg,#8e44ad,#9b59b6)">
+                <i class="fas fa-hand-sparkles"></i>
+              </div>
+              <div class="why-text">
+                <h4>Hygienic Cooking</h4>
+                <p>HACCP-certified kitchen. Every dish prepared under strict food safety and hygiene protocols.</p>
+              </div>
+            </div>
+
+            <div class="why-card">
+              <div class="why-icon" style="background: linear-gradient(135deg,#3498db,#2980b9)">
+                <i class="fas fa-headset"></i>
+              </div>
+              <div class="why-text">
+                <h4>24/7 Support</h4>
+                <p>Our customer care team is always available to ensure your experience is perfect every time.</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ MENU CATEGORIES ══════════════════════ -->
+  <section class="menu-categories section" id="menu-categories">
+    <div class="container">
+
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">🍽️ Browse By Category</span>
+        <h2 class="section-title">Explore Our <span class="accent">Menu</span></h2>
+        <p class="section-desc">
+          From juicy burgers to artisan pizzas — discover a world of flavors
+          crafted with passion.
+        </p>
+      </div>
+
+      <div class="categories-grid" id="menu">
+
+        <div class="category-card" data-category="burgers" data-aos="fade-up" data-aos-delay="100">
+          <div class="cat-image">
+            <img src="https://images.unsplash.com/photo-1571091718767-18b5b1457add?w=300&h=200&fit=crop" alt="Burgers" />
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-body">
+            <div class="cat-emoji">🍔</div>
+            <h3>Burgers</h3>
+            <p>12 items</p>
+          </div>
+          <a href="#featured" class="cat-link">Order Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="category-card" data-category="pizza" data-aos="fade-up" data-aos-delay="150">
+          <div class="cat-image">
+            <img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=300&h=200&fit=crop" alt="Pizza" />
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-body">
+            <div class="cat-emoji">🍕</div>
+            <h3>Pizza</h3>
+            <p>18 items</p>
+          </div>
+          <a href="#featured" class="cat-link">Order Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="category-card" data-category="bbq" data-aos="fade-up" data-aos-delay="200">
+          <div class="cat-image">
+            <img src="https://images.unsplash.com/photo-1529193591184-b1d58069ecdd?w=300&h=200&fit=crop" alt="BBQ" />
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-body">
+            <div class="cat-emoji">🥩</div>
+            <h3>BBQ & Grills</h3>
+            <p>10 items</p>
+          </div>
+          <a href="#featured" class="cat-link">Order Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="category-card" data-category="drinks" data-aos="fade-up" data-aos-delay="250">
+          <div class="cat-image">
+            <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=300&h=200&fit=crop" alt="Drinks" />
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-body">
+            <div class="cat-emoji">🥤</div>
+            <h3>Drinks</h3>
+            <p>22 items</p>
+          </div>
+          <a href="#featured" class="cat-link">Order Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+        <div class="category-card" data-category="desserts" data-aos="fade-up" data-aos-delay="300">
+          <div class="cat-image">
+            <img src="https://images.unsplash.com/photo-1563729784474-d77dbb933a9e?w=300&h=200&fit=crop" alt="Desserts" />
+            <div class="cat-overlay"></div>
+          </div>
+          <div class="cat-body">
+            <div class="cat-emoji">🍰</div>
+            <h3>Desserts</h3>
+            <p>15 items</p>
+          </div>
+          <a href="#featured" class="cat-link">Order Now <i class="fas fa-arrow-right"></i></a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════ SPECIAL OFFER BANNER ══════════════════════ -->
+  <section class="promo-banner" id="offers">
+    <div class="promo-bg-shapes">
+      <div class="promo-shape promo-shape-1"></div>
+      <div class="promo-shape promo-shape-2"></div>
+    </div>
+    <div class="container">
+
+      <div class="promo-grid">
+
+        <!-- Promo 1 -->
+        <div class="promo-card promo-main" data-aos="fade-right">
+          <div class="promo-tag">⏰ Today Only</div>
+          <div class="promo-discount">20% OFF</div>
+          <h3>Your First Order!</h3>
+          <p>Use code <strong class="promo-code">FOODIE20</strong> at checkout and enjoy 20% off your entire first order. No minimum spend!</p>
+          <div class="promo-timer" id="promoTimer">
+            <div class="timer-block">
+              <span class="timer-num" id="timerHours">08</span>
+              <span class="timer-label">Hours</span>
+            </div>
+            <span class="timer-colon">:</span>
+            <div class="timer-block">
+              <span class="timer-num" id="timerMins">45</span>
+              <span class="timer-label">Mins</span>
+            </div>
+            <span class="timer-colon">:</span>
+            <div class="timer-block">
+              <span class="timer-num" id="timerSecs">30</span>
+              <span class="timer-label">Secs</span>
+            </div>
+          </div>
+          <a href="#featured" class="btn btn-white btn-large">
+            <i class="fas fa-bolt"></i> Claim Offer
+          </a>
+        </div>
+
+        <!-- Promo 2 -->
+        <div class="promo-secondary-cards">
+
+          <div class="promo-card promo-small" data-aos="fade-up" data-aos-delay="100">
+            <div class="promo-small-icon">🛵</div>
+            <div class="promo-small-content">
+              <div class="promo-small-disc">FREE</div>
+              <h4>Free Delivery</h4>
+              <p>On all orders above $25. No questions asked!</p>
+              <span class="promo-code-sm">AUTO APPLIED</span>
+            </div>
+          </div>
+
+          <div class="promo-card promo-small" data-aos="fade-up" data-aos-delay="150">
+            <div class="promo-small-icon">🎁</div>
+            <div class="promo-small-content">
+              <div class="promo-small-disc">15% OFF</div>
+              <h4>Weekend Special</h4>
+              <p>Every Saturday and Sunday. Valid on all categories.</p>
+              <span class="promo-code-sm">WEEKEND15</span>
+            </div>
+          </div>
+
+          <div class="promo-card promo-small" data-aos="fade-up" data-aos-delay="200">
+            <div class="promo-small-icon">👑</div>
+            <div class="promo-small-content">
+              <div class="promo-small-disc">LOYALTY</div>
+              <h4>Rewards Program</h4>
+              <p>Earn points on every order. Redeem for free meals!</p>
+              <span class="promo-code-sm">JOIN FREE</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ HOW IT WORKS ══════════════════════ -->
+  <section class="how-it-works section" id="how-it-works">
+    <div class="container">
+
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">📱 Simple & Easy</span>
+        <h2 class="section-title">How It <span class="accent">Works</span></h2>
+        <p class="section-desc">
+          Getting your favorite meal has never been easier. Just 4 simple steps
+          and your food is on the way!
+        </p>
+      </div>
+
+      <div class="steps-wrapper">
+        <div class="steps-line"></div>
+
+        <div class="steps-grid">
+
+          <div class="step-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="step-number">01</div>
+            <div class="step-icon-wrapper">
+              <div class="step-icon">
+                <i class="fas fa-utensils"></i>
+              </div>
+            </div>
+            <h3>Choose Your Meal</h3>
+            <p>Browse our extensive menu of 200+ delicious items. Filter by category, diet preference, or price.</p>
+          </div>
+
+          <div class="step-card" data-aos="fade-up" data-aos-delay="150">
+            <div class="step-number">02</div>
+            <div class="step-icon-wrapper">
+              <div class="step-icon">
+                <i class="fas fa-shopping-cart"></i>
+              </div>
+            </div>
+            <h3>Add to Cart</h3>
+            <p>Customize your order, select portions, add special instructions, and build your perfect meal.</p>
+          </div>
+
+          <div class="step-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="step-number">03</div>
+            <div class="step-icon-wrapper">
+              <div class="step-icon">
+                <i class="fas fa-credit-card"></i>
+              </div>
+            </div>
+            <h3>Quick Checkout</h3>
+            <p>Pay securely with card, PayPal, or cash on delivery. Apply discount codes for extra savings.</p>
+          </div>
+
+          <div class="step-card" data-aos="fade-up" data-aos-delay="250">
+            <div class="step-number">04</div>
+            <div class="step-icon-wrapper">
+              <div class="step-icon">
+                <i class="fas fa-motorcycle"></i>
+              </div>
+            </div>
+            <h3>Fast Delivery</h3>
+            <p>Track your order in real-time. Our riders deliver fresh, hot meals to your door in 30 minutes!</p>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- App Download -->
+      <div class="app-download" data-aos="fade-up">
+        <div class="app-content">
+          <div class="app-text">
+            <h3>Get the FoodieHub App</h3>
+            <p>Order faster, track live, and get exclusive app-only deals. Available on iOS & Android.</p>
+            <div class="app-buttons">
+              <a href="#" class="app-btn">
+                <i class="fab fa-apple"></i>
+                <div>
+                  <span>Download on</span>
+                  <strong>App Store</strong>
+                </div>
+              </a>
+              <a href="#" class="app-btn">
+                <i class="fab fa-google-play"></i>
+                <div>
+                  <span>Get it on</span>
+                  <strong>Google Play</strong>
+                </div>
+              </a>
+            </div>
+          </div>
+          <div class="app-image">
+            <div class="app-phone">
+              <div class="phone-screen">
+                <div class="phone-notch"></div>
+                <div class="phone-content">
+                  <div class="phone-header">🍔 FoodieHub</div>
+                  <div class="phone-items">
+                    <div class="phone-item">Smash Burger $12.99</div>
+                    <div class="phone-item">Margherita $14.99</div>
+                    <div class="phone-item">Lava Cake $7.99</div>
+                  </div>
+                  <div class="phone-cta">Order Now 🚀</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════ TESTIMONIALS ══════════════════════ -->
+  <section class="testimonials section" id="testimonials">
+    <div class="container">
+
+      <div class="section-header" data-aos="fade-up">
+        <span class="section-tag">❤️ Happy Customers</span>
+        <h2 class="section-title">What People <span class="accent">Say</span></h2>
+        <p class="section-desc">
+          Don't take our word for it. Here's what our amazing customers say
+          about their FoodieHub experience.
+        </p>
+      </div>
+
+      <!-- Overall Rating -->
+      <div class="overall-rating" data-aos="fade-up">
+        <div class="overall-score">4.9</div>
+        <div class="overall-info">
+          <div class="overall-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p>Based on 50,000+ verified reviews</p>
+          <div class="rating-bars">
+            <div class="rating-bar-row"><span>5★</span><div class="rbar"><div class="rfill" style="width:85%"></div></div><span>85%</span></div>
+            <div class="rating-bar-row"><span>4★</span><div class="rbar"><div class="rfill" style="width:10%"></div></div><span>10%</span></div>
+            <div class="rating-bar-row"><span>3★</span><div class="rbar"><div class="rfill" style="width:3%"></div></div><span>3%</span></div>
+            <div class="rating-bar-row"><span>2★</span><div class="rbar"><div class="rfill" style="width:1%"></div></div><span>1%</span></div>
+            <div class="rating-bar-row"><span>1★</span><div class="rbar"><div class="rfill" style="width:1%"></div></div><span>1%</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Testimonials Grid -->
+      <div class="testimonials-grid">
+
+        <div class="review-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="review-header">
+            <img
+              src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face"
+              alt="Sarah Mitchell"
+              class="reviewer-avatar"
+            />
+            <div class="reviewer-info">
+              <h4>Sarah Mitchell</h4>
+              <span class="reviewer-title">Food Blogger</span>
+            </div>
+            <div class="review-verified">✅ Verified</div>
+          </div>
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="review-text">
+            "Absolutely blown away by the quality! The Smash Burger arrived
+            perfectly wrapped and still piping hot. The flavors were incredible —
+            tastes exactly like a high-end restaurant, delivered to my couch.
+            FoodieHub has completely spoiled me! 🍔❤️"
+          </p>
+          <div class="review-meta">
+            <span class="review-dish">🍔 Classic Smash Burger</span>
+            <span class="review-date">2 days ago</span>
+          </div>
+        </div>
+
+        <div class="review-card featured-review" data-aos="fade-up" data-aos-delay="150">
+          <div class="review-header">
+            <img
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face"
+              alt="James Okonkwo"
+              class="reviewer-avatar"
+            />
+            <div class="reviewer-info">
+              <h4>James Okonkwo</h4>
+              <span class="reviewer-title">Regular Customer</span>
+            </div>
+            <div class="review-verified">✅ Verified</div>
+          </div>
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="review-text">
+            "I order from FoodieHub at least 3 times a week. The BBQ Ribs Platter
+            is out of this world — fall-off-the-bone tender with the most amazing
+            smoky glaze. Delivery is always within 25 minutes. Best food delivery
+            service I've ever used, hands down. 🥩🔥"
+          </p>
+          <div class="review-meta">
+            <span class="review-dish">🥩 BBQ Ribs Platter</span>
+            <span class="review-date">5 days ago</span>
+          </div>
+        </div>
+
+        <div class="review-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="review-header">
+            <img
+              src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face"
+              alt="Emma Rodriguez"
+              class="reviewer-avatar"
+            />
+            <div class="reviewer-info">
+              <h4>Emma Rodriguez</h4>
+              <span class="reviewer-title">Working Mom</span>
+            </div>
+            <div class="review-verified">✅ Verified</div>
+          </div>
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="review-text">
+            "FoodieHub is a lifesaver for busy parents! The family meal deals are
+            incredible value. Kids absolutely love the pizza, and I can always
+            find something for everyone. The app is so easy to use and delivery
+            tracking is super accurate. 10/10 recommend! 🍕👨‍👩‍👧‍👦"
+          </p>
+          <div class="review-meta">
+            <span class="review-dish">🍕 Margherita Royale</span>
+            <span class="review-date">1 week ago</span>
+          </div>
+        </div>
+
+        <div class="review-card" data-aos="fade-up" data-aos-delay="250">
+          <div class="review-header">
+            <img
+              src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face"
+              alt="David Kim"
+              class="reviewer-avatar"
+            />
+            <div class="reviewer-info">
+              <h4>David Kim</h4>
+              <span class="reviewer-title">Young Professional</span>
+            </div>
+            <div class="review-verified">✅ Verified</div>
+          </div>
+          <div class="review-stars">
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i><i class="fas fa-star"></i>
+            <i class="fas fa-star"></i>
+          </div>
+          <p class="review-text">
+            "The Chocolate Lava Cake is worth every penny — molten center,
+            perfect texture, served with actual quality ice cream. But honestly,
+            everything I've tried is exceptional. The customer service team
+            resolved my one query in minutes. A truly premium experience! 🍰✨"
+          </p>
+          <div class="review-meta">
+            <span class="review-dish">🍰 Chocolate Lava Cake</span>
+            <span class="review-date">3 days ago</span>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════════════════ FINAL CTA SECTION ══════════════════════ -->
+  <section class="final-cta">
+    <div class="cta-bg">
+      <div class="cta-shape-1"></div>
+      <div class="cta-shape-2"></div>
+    </div>
+    <div class="container">
+      <div class="cta-content" data-aos="fade-up">
+        <div class="cta-emoji">🍽️</div>
+        <h2>Ready to Order Your<br/><span>Favorite Meal?</span></h2>
+        <p>
+          Join over 50,000 happy customers enjoying restaurant-quality food
+          delivered to their door. Your perfect meal is just a few clicks away.
+        </p>
+        <div class="cta-buttons">
+          <a href="#featured" class="btn btn-white btn-large">
+            <i class="fas fa-utensils"></i>
+            Order Now — It's Easy!
+          </a>
+          <a href="tel:+1234567890" class="btn btn-outline-white btn-large">
+            <i class="fas fa-phone"></i>
+            Call Us: (123) 456-7890
+          </a>
+        </div>
+        <div class="cta-guarantee">
+          <i class="fas fa-shield-alt"></i>
+          <span>30-min delivery guarantee or your next order is FREE</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════ FOOTER ══════════════════════ -->
+  <footer class="footer" id="contact">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+
+          <!-- Brand -->
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <span class="logo-icon-f">🍔</span>
+              <div>
+                <span class="logo-main">FoodieHub</span>
+                <span class="logo-sub">Fresh & Fast</span>
+              </div>
+            </div>
+            <p>
+              Delivering happiness, one meal at a time. Premium quality food
+              with lightning-fast delivery — that's our promise to you.
+            </p>
+            <div class="footer-socials">
+              <a href="#" aria-label="Facebook" class="social-link facebook">
+                <i class="fab fa-facebook-f"></i>
+              </a>
+              <a href="#" aria-label="Instagram" class="social-link instagram">
+                <i class="fab fa-instagram"></i>
+              </a>
+              <a href="#" aria-label="Twitter" class="social-link twitter">
+                <i class="fab fa-twitter"></i>
+              </a>
+              <a href="#" aria-label="YouTube" class="social-link youtube">
+                <i class="fab fa-youtube"></i>
+              </a>
+              <a href="#" aria-label="TikTok" class="social-link tiktok">
+                <i class="fab fa-tiktok"></i>
+              </a>
+            </div>
+          </div>
+
+          <!-- Quick Links -->
+          <div class="footer-links">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+              <li><a href="#featured"><i class="fas fa-chevron-right"></i> Featured Dishes</a></li>
+              <li><a href="#menu-categories"><i class="fas fa-chevron-right"></i> Menu</a></li>
+              <li><a href="#offers"><i class="fas fa-chevron-right"></i> Special Offers</a></li>
+              <li><a href="#testimonials"><i class="fas fa-chevron-right"></i> Reviews</a></li>
+              <li><a href="#how-it-works"><i class="fas fa-chevron-right"></i> How It Works</a></li>
+            </ul>
+          </div>
+
+          <!-- Categories -->
+          <div class="footer-links">
+            <h4>Menu Categories</h4>
+            <ul>
+              <li><a href="#menu"><i class="fas fa-chevron-right"></i> 🍔 Burgers</a></li>
+              <li><a href="#menu"><i class="fas fa-chevron-right"></i> 🍕 Pizzas</a></li>
+              <li><a href="#menu"><i class="fas fa-chevron-right"></i> 🥩 BBQ & Grills</a></li>
+              <li><a href="#menu"><i class="fas fa-chevron-right"></i> 🥤 Drinks</a></li>
+              <li><a href="#menu"><i class="fas fa-chevron-right"></i> 🍰 Desserts</a></li>
+              <li><a href="#menu"><i class="fas fa-chevron-right"></i> 🧀 Snacks</a></li>
+            </ul>
+          </div>
+
+          <!-- Contact -->
+          <div class="footer-contact">
+            <h4>Contact Us</h4>
+            <div class="contact-item">
+              <i class="fas fa-map-marker-alt"></i>
+              <div>
+                <strong>Address</strong>
+                <span>123 Foodie Street, Downtown<br/>New York, NY 10001</span>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-phone"></i>
+              <div>
+                <strong>Phone</strong>
+                <a href="tel:+1234567890">(123) 456-7890</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-envelope"></i>
+              <div>
+                <strong>Email</strong>
+                <a href="mailto:hello@foodiehub.com">hello@foodiehub.com</a>
+              </div>
+            </div>
+            <div class="contact-item">
+              <i class="fas fa-clock"></i>
+              <div>
+                <strong>Opening Hours</strong>
+                <span>Mon–Sun: 9:00 AM – 11:00 PM</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Newsletter -->
+    <div class="footer-newsletter">
+      <div class="container">
+        <div class="newsletter-content">
+          <div class="newsletter-text">
+            <h4>🔔 Subscribe for Exclusive Deals!</h4>
+            <p>Get the best offers, new menu alerts, and 10% OFF your next order.</p>
+          </div>
+          <form class="newsletter-form" id="newsletterForm">
+            <input type="email" placeholder="Enter your email address..." required />
+            <button type="submit" class="btn btn-primary">Subscribe</button>
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-content">
+          <p>© 2025 <strong>FoodieHub</strong>. All Rights Reserved. Made with ❤️ for food lovers.</p>
+          <div class="footer-bottom-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Cookie Policy</a>
+          </div>
+          <div class="payment-icons">
+            <i class="fab fa-cc-visa"></i>
+            <i class="fab fa-cc-mastercard"></i>
+            <i class="fab fa-cc-paypal"></i>
+            <i class="fab fa-cc-apple-pay"></i>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </footer>
+
+  <!-- Back To Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast">
+    <div class="toast-icon">🛒</div>
+    <div class="toast-msg" id="toastMsg">Item added to cart!</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
